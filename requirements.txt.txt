@@ -1,0 +1,14 @@
+python-dotenv
+pypdf
+pymupdf4llm
+langchain-text-splitters
+sentence-transformers
+transformers
+torch
+numpy
+faiss-cpu
+pillow
+google-genai
+librosa
+nvidia-riva-client
+ipython
